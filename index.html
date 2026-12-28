@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="Add faster battles, instant text, more EXP and other enhancements to your copy of Digimon Story: Lost Evolution, in your browser." />
+    <title>Lost Evolution Patcher</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='1' width='12' height='14' rx='2' fill='%23c2500f'/%3E%3Crect x='4' y='3' width='8' height='4' fill='%23fff'/%3E%3Crect x='4' y='9' width='8' height='4' fill='%23fff'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Lost Evolution Patcher</h1>
+      <p>Choose the enhancements you want for the English version of <cite>Digimon Story: Lost Evolution</cite> and get a patched ROM.</p>
+      <p class="privacy"><strong>Your ROM is never uploaded.</strong> All the work happens in this browser tab, on your device.</p>
+    </header>
+
+    <main>
+      <noscript><p class="message error">This page needs JavaScript, because the patching happens in your browser.</p></noscript>
+
+      <section aria-labelledby="rom-title">
+        <h2 id="rom-title"><span class="step" aria-hidden="true">1</span>Your ROM</h2>
+        <div id="drop" class="drop">
+          <input type="file" id="rom" aria-describedby="rom-help" />
+          <label for="rom"><span class="button">Choose ROM file</span> <span class="drop-hint">or drop it here</span></label>
+          <p id="rom-name" class="file-name" hidden></p>
+        </div>
+        <p id="rom-help" class="hint">You need your own copy (.nds) with the English fan translation already applied.</p>
+        <p id="rom-status" class="message" role="status" hidden></p>
+      </section>
+
+      <section aria-labelledby="features-title">
+        <h2 id="features-title"><span class="step" aria-hidden="true">2</span>Enhancements</h2>
+        <div class="presets">
+          <button type="button" id="defaults">Recommended</button>
+          <button type="button" id="all">Select all</button>
+          <button type="button" id="none">Clear all</button>
+        </div>
+        <div id="features"></div>
+      </section>
+
+      <section aria-labelledby="patch-title">
+        <h2 id="patch-title"><span class="step" aria-hidden="true">3</span>Patched ROM</h2>
+        <button type="button" id="patch" class="button" disabled>Patch and download</button>
+        <p id="patch-hint" class="hint"></p>
+        <p id="patch-status" class="message" role="status" hidden></p>
+        <p id="result" hidden><a id="download">Download again</a><span id="hash" class="hash"></span></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>This is an unofficial fan project. It is not made or approved by Bandai Namco, Toei Animation or Nintendo. No ROM is provided here; please do not ask for one.</p>
+      <p>
+        English translation by Operation Decoded. Enhancements from
+        <a href="https://github.com/E-M-B-E-R/digimon-story-lost-evolution-enhanced">Lost Evolution Enhanced</a>, built on the
+        <a href="https://github.com/E-M-B-E-R/digimon-lost-evolution-english-disassembly">disassembly</a>.
+      </p>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
